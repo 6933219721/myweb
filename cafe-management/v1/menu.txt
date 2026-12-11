@@ -1,0 +1,44 @@
+[Coffee]
+Espresso	35
+Americano	70
+Latte	85
+Mocha	90
+Cappuccino	85
+Macchiato	95
+Flatwhile	85
+
+
+[Tea]
+ThaiTea	60
+MatchaGreenTea	85
+HojichaGreenTea	100
+GenmaichaGreentea	100
+BlackTea	55	
+GrapeTea	65
+BubbleTea	65
+PeachTea	65
+MixberryTea	70
+
+[MilkandCocoa]
+Freshmilk	50
+Cocoa	65
+OvaltineVolcano	80
+IcedMilo	60
+PinkyMilky	65
+OreoMilkFrappe	90
+
+[Smoothies&Juices]
+FreshOrangeJuice	100
+StrawberrySmoothie	120
+BlueberrySmoothie	130
+Mango Smoothie	95
+CoconutJuice	100
+
+[CakeandBakery]
+Chocolatechipcookie	90
+Brownie	100
+StrawberryCheesecake	125
+CoconutCake	120
+ChocolateFudgeCake	135
+MatchaCrepeCake	150
+CarrotCake	130
