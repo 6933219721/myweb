@@ -1,0 +1,28 @@
+name: Tuhuw Bot tests
+
+on:
+  push:
+    paths: ["tuhuw-bot/**", ".github/workflows/tuhuw-bot-tests.yml"]
+  pull_request:
+    paths: ["tuhuw-bot/**", ".github/workflows/tuhuw-bot-tests.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]
+    defaults:
+      run:
+        working-directory: tuhuw-bot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -r requirements-dev.txt
+      - run: python -c "import tuhuw.bot"
+      - run: pytest -v

@@ -2,3 +2,8 @@ build/
 *.exe
 *.o
 .DS_Store
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.db

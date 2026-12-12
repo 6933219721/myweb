@@ -4,7 +4,7 @@
 
 A console program for a small café: take table bookings, look them up, show the menu, and take orders with a loyalty discount.
 
-I wrote **v1** in high school (Grade 11). After a term of Computer Programming and Data Structures at CEDT, Chulalongkorn, I came back to it as a tester: I tried to break my own program, wrote down every bug I found, and built **v2** with a fix and an automated test for each one.
+I wrote **v1** myself in high school (Grade 11). After a term of Computer Programming and Data Structures at CEDT, Chulalongkorn, I came back to it as a tester: I tried unusual input to find what breaks. I built **v2** together with an AI coding assistant (Claude), which wrote most of the fixes and tests while I learned from them.
 
 > **สรุปภาษาไทย:** โปรแกรมจัดการคาเฟ่ที่เขียนตอน ม.5 (v1) กลับมาทดสอบใหม่ เจอบั๊ก 7 จุด แก้ทั้งหมดใน v2 และเขียน unit test ยืนยันทุกจุด รันอัตโนมัติด้วย GitHub Actions บน Windows, macOS และ Linux
 
