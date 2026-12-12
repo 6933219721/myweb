@@ -1,0 +1,8 @@
+Name		Number of customers	Time
+Moodaeng		2	16.30
+Name		Number of customers	Time
+Mint		3	15.00
+Name		Number of customers	Time
+Kitty		4	11.00
+Name		Number of customers	Time
+Minmin		4	10.45
