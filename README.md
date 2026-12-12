@@ -1,6 +1,6 @@
 # Minchapak Supatan (Minmin) · Portfolio
 
-First-year **Computer Engineering and Digital Technology (CEDT)** student at Chulalongkorn University, from Hang Dong, Chiang Mai. I like building tools I actually use, and testing them until I trust them.
+First-year **Computer Engineering and Digital Technology (CEDT)** student at Chulalongkorn University, from Hang Dong, Chiang Mai. I learn best by building things I use myself.
 
 📧 minchapak.s@gmail.com
 
@@ -8,8 +8,8 @@ First-year **Computer Engineering and Digital Technology (CEDT)** student at Chu
 
 | Project | What it is | Tech | Status |
 |---|---|---|---|
-| [**Tuhuw Bot**](tuhuw-bot/) | A Discord bot for my deadlines: quick notes in English or Thai, a morning summary, and reminders 24h and 2h before each due time | Python, discord.py, SQLite, pytest, GitHub Actions | Working · 37 tests |
-| [**Cafe Management**](cafe-management/) | My Grade 11 café program, re-tested as a QA exercise: 7 bugs found, fixed and covered by automated tests | C++17, CMake, GitHub Actions | Done · 38 checks |
+| [**Tuhuw Bot**](tuhuw-bot/) | A Discord bot for my deadlines: quick notes in English or Thai, a morning summary, and reminders before each due time. Built with an AI coding assistant while I learn Python | Python, discord.py, SQLite, pytest, GitHub Actions | Working · 37 tests |
+| [**Cafe Management**](cafe-management/) | My own Grade 11 café program, re-tested: 7 bugs found, then fixed and covered by tests with an AI coding assistant | C++17, CMake, GitHub Actions | Done · 38 checks |
 | **Minmin's Space** | A personal study and planning web app; Tuhuw Bot is its first part | Flask, SQLite (planned) | In design |
 
 ### Tuhuw Bot
@@ -23,11 +23,11 @@ Discord is the only app I open on my phone, so that is where tasks go in and rem
 
 ### Cafe Management: re-tested and rebuilt
 
-I went back to my first real program and tried to break it. Searching "Min" returned Mint's booking, a quantity of −3 gave a negative total, and typing a letter crashed the menu. v2 fixes all 7 bugs, keeps the rules apart from the console so they can be tested, and still reads the files v1 wrote. [Bug table and write-up →](cafe-management/)
+I went back to my first real program and tried to break it. Searching "Min" returned Mint's booking, a quantity of −3 gave a negative total, and typing a letter crashed the menu. v2, built with an AI coding assistant, fixes all 7 bugs and still reads the files v1 wrote. [Bug table and write-up →](cafe-management/)
 
 ### Minmin's Space (in design)
 
-One calm place that shows what to do today, finds class files in Google Drive before exams, and reminds me on Discord. I reviewed each draft against Nielsen's usability heuristics and fixed 6 problems before writing any code.
+One calm place that shows what to do today, finds class files in Google Drive before exams, and reminds me on Discord. The design went through several rounds of feedback before any code.
 
 ![Today page design of Minmin's Space](docs/minmins-space-today.png)
 
@@ -38,6 +38,6 @@ One calm place that shows what to do today, finds class files in Google Drive be
 
 ## Skills
 
-C++ · Python · SQLite · Git and GitHub · GitHub Actions (CI) · CMake · pytest · unit testing and edge-case analysis · usability heuristic review
+C++ (coursework level) · basic Python · VS Code · Git and GitHub (beginner)
 
 Languages: Thai (native), English, Chinese (beginner)

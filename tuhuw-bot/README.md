@@ -6,6 +6,8 @@ A Discord bot that keeps track of my deadlines. I only use Discord on my phone, 
 
 It's named after Tuhuw, my cat. 🤍
 
+> **How it was made:** I'm building this with an AI coding assistant (Claude) while I learn Python. I decided what it should do and how it should feel to use; most of the code and tests were written with the assistant, and I'm working through them to understand every part.
+
 > **สรุปภาษาไทย:** บอท Discord ส่วนตัวสำหรับจดงานและเตือน deadline พิมพ์สั้นๆ แบบที่พิมพ์จริง เช่น `/add calc pset 4 fri 8am !high` หรือ `/add จีน ท่องศัพท์ พรุ่งนี้ 17น. ด่วน` บอทแยกวิชา วันส่ง เวลา และความด่วนให้เอง ส่งสรุปตอน 8 โมงเช้า และเตือนก่อนส่ง 24 ชั่วโมงกับ 2 ชั่วโมง
 
 ## Why
